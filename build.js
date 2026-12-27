@@ -34,7 +34,8 @@ for(const m of mods){
  page(link(m),m.nome+' para Proton Bus | ARNØX',m.descricao||`Mod ${m.nome} para Proton Bus.`,
  `<div class="top"><a class="back" href="/" aria-label="Voltar">←</a>${art(m)}</div><div class="title"><b>ARNØX</b><h1${fonte(m)}>${esc(m.nome)}</h1></div>
 <div class="meta">${square(m)}<div><b>${esc(m.versoes||'Única')}</b><small>Versões</small></div><div><b>${m.ano}</b><small>Lançamento</small></div>${m.tamanho?`<div><b>${esc(m.tamanho)}</b><small>Tamanho</small></div>`:''}<div><b>Proton Bus</b><small>Jogo</small></div></div>
-${m.download?`<a class="btn" href="${esc(m.download)}" rel="noopener">Baixar</a>`:'<span class="btn off">Download em breve</span>'}<small style="margin-top:8px">Gratuito • Site com anúncios</small>
+${(()=>{const l=(m.downloads||[]).filter(d=>d.link);if(!l.length&&m.download)l.push({nome:'',link:m.download});return l.length?l.map(d=>`<a class="btn" style="margin-bottom:10px" href="${esc(d.link)}" rel="noopener">Baixar${d.nome?' '+esc(d.nome):''}</a>`).join(''):'<span class="btn off">Download em breve</span>'})()}
+<small style="margin-top:8px">Gratuito • Site com anúncios</small>
 ${shots||holders?`<div class="shots">${shots||holders}</div>`:''}
 <h2>Sobre este mod</h2><p>${esc(m.descricao||(previa?'Aqui entra o texto sobre o mapa: trajeto, destaques e como instalar.':`Mod ${m.nome} para Proton Bus, criado pela ARNØX.`))}</p>
 ${m.novidades?`<h2>Novidades</h2><div class="box"><p>${esc(m.novidades)}</p></div>`:''}${ad}
