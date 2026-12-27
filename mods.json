@@ -69,21 +69,23 @@
   "nome": "São João de Meriti",
   "versoes": "v0.9, v1, v1.5 e v2",
   "ano": 2025,
-  "download": "",
+  "downloads": [
+  { "nome": "Fase 4", "link": "https://www.mediafire.com/file/jtktb0t7fzn7srr/%2528TeO%252B%2529_Mapa_S%25C3%25A3o_Jo%25C3%25A3o_de_Meriti_-_v2_%255BSHOPPING_UPDATE%255D.zip/file" }
+  ],
   "imagem": "img/SJMcapa.png",
-  "descricao": "",
+  "descricao": "O São João está de volta! Recebendo sua segunda versão sequencial denominada de SHOPPING UPDATE, um dos queridinhos da página nos leva ao Shopping Grande Rio e a Rodovia Presidente Dutra, nos mostrando uma nova linha e a extensão da 103I para seu pf da vida real!",
   "icone": "img/SJMicon.jpg",
   "prints": [],
   "video": "https://youtu.be/h8m_gYv4-x4?is=IJePPxuANMSSbPKL",
   "tamanho": "",
-  "novidades": "",
+  "novidades": "Shopping Grande Rio, 103I estendida e nova 7005",
   "fonte": "Google Sans"
  },
  {
   "nome": "Costa Verde",
   "versoes": "v1 e v1.5",
   "ano": 2025,
-  "download": [
+  "downloads": [
   { "nome": "Fase 4", "link": "https://sharemods.com/g2yzt1x37ch4/__40_TeO___41__Mapa_Costa_Verde_-_GRAPHIC_UPDATE__OFFICIAL_VERSION_.zip.html" }
 ],
   "imagem": "img/CVcapa.png",
