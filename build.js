@@ -27,9 +27,10 @@ page('/','ARNØX | Mods para Proton Bus','Mapas e mods para Proton Bus criados p
 page('/pesquisa/','Pesquisar mods | ARNØX','Busque os mods da ARNØX por nome ou ano.',
  `<h1>Pesquisa</h1><div class="tools"><input id="q" placeholder="Nome ou ano" aria-label="Buscar mod"></div><div class="list">${mods.map(item).join('')}</div>${ad}<script>const q=document.getElementById('q');function f(){const t=q.value.normalize('NFD').replace(/[^\\w ]/g,'').trim().replace(/ +/g,'-').toLowerCase();document.querySelectorAll('.item').forEach(i=>i.classList.toggle('hide',!(i.dataset.n.includes(t)||i.dataset.a===t)))}q.oninput=f;q.value=location.hash.slice(1);f()</script>`);
 const previa=process.env.PREVIA;
+const yt=v=>{const t=String(v||'').trim(),r=t.match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/|live\/)([\w-]{11})/);return r?r[1]:/^[\w-]{11}$/.test(t)?t:''};
 const square=m=>`<div class="art" style="--l:${16+mods.indexOf(m)*11%24}%${m.icone?`;background-image:url('/${esc(m.icone)}')`:''}"><b>${m.icone?'':esc(m.nome[0])}</b></div>`;
 for(const m of mods){
- const shots=(m.video?`<iframe src="https://www.youtube-nocookie.com/embed/${esc(m.video)}" title="Vídeo de ${esc(m.nome)}" allowfullscreen></iframe>`:'')+(m.prints||[]).map(p=>`<img src="/${esc(p)}" alt="Print de ${esc(m.nome)}" loading="lazy">`).join('');
+ const shots=(yt(m.video)?`<iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/${yt(m.video)}" title="Vídeo de ${esc(m.nome)}" allowfullscreen></iframe>`:'')+(m.prints||[]).map(p=>`<img src="/${esc(p)}" alt="Print de ${esc(m.nome)}" loading="lazy">`).join('');
  const holders=previa?'<div class="ph">Vídeo ou print 1</div><div class="ph">Print 2</div>':'';
  page(link(m),m.nome+' para Proton Bus | ARNØX',m.descricao||`Mod ${m.nome} para Proton Bus.`,
  `<div class="top"><a class="back" href="/" aria-label="Voltar">←</a>${art(m)}</div><div class="title"><b>ARNØX</b><h1${fonte(m)}>${esc(m.nome)}</h1></div>
@@ -58,3 +59,5 @@ write('_headers',`/*
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000
 `);
+
+for(const m of mods)if(m.video&&!yt(m.video))console.log('Vídeo não reconhecido em '+m.nome+': '+m.video);
