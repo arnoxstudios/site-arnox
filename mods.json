@@ -19,16 +19,16 @@
  },
  {
   "nome": "Caminhos do Rio",
-  "versoes": "v1, v1.5 e v2",
-  "ano": 2026,
+  "versoes": "v1, v1.5, v2 e v2.10",
+  "ano": 2027,
   "download": "",
   "imagem": "img/CDRcapa.jpg",
-  "descricao": "",
+  "descricao": "Retorne aos confins da Baixada, e explore 7 municípios diferentes",
   "icone": "",
   "prints": [],
-  "video": "",
-  "tamanho": "",
-  "novidades": "",
+  "video": "https://youtu.be/2i7D5RRi1Zo?is=BkKDkS2KQ_g0O9Mj",
+  "tamanho": "A concluir",
+  "novidades": "2027.1",
   "fonte": "Boogaloo"
  },
  {
@@ -83,14 +83,16 @@
   "nome": "Costa Verde",
   "versoes": "v1 e v1.5",
   "ano": 2025,
-  "download": "",
+  "download": [
+  { "nome": "Fase 4", "link": "https://sharemods.com/g2yzt1x37ch4/__40_TeO___41__Mapa_Costa_Verde_-_GRAPHIC_UPDATE__OFFICIAL_VERSION_.zip.html" }
+],
   "imagem": "img/CVcapa.png",
-  "descricao": "",
+  "descricao": "Bem-vindo ao Costa Verde! De forma totalmente nova, o CST Verde retorna trazendo um novo olhar para o poder gráfico do Proton Bus Simulator. Com relevos realistas (tirados do Google), mares de água realista, luzes melhoradas, gps com ruas e outras novidades.",
   "icone": "",
   "prints": [],
   "video": "https://youtu.be/1scltUNGYJ0?is=1hOJHqVPMfAJCHNh",
-  "tamanho": "",
-  "novidades": "",
+  "tamanho": "456MB",
+  "novidades": "Mudanças visuais no relevo e cursos hídricos",
   "fonte": "Boogaloo"
  },
  {
@@ -103,7 +105,7 @@
   "icone": "img/BRxicon.jpg",
   "prints": [],
   "video": "",
-  "tamanho": "",
+  "tamanho": "A concluir",
   "novidades": "2027 Summer",
   "fonte": "Rouge Script"
  },
@@ -123,16 +125,16 @@
  },
  {
   "nome": "Nova Iguaçu",
-  "versoes": "v0.9 e v1",
-  "ano": 2024,
+  "versoes": "v1",
+  "ano": 2027,
   "download": "",
   "imagem": "",
-  "descricao": "",
+  "descricao": "Retorne a Nova Iguaçu sob uma nova ótica, abandone o passado e deslumbre o presente realista do 2° maior município da Baixada Fluminense",
   "icone": "img/NIicon.jpg",
   "prints": [],
   "video": "",
-  "tamanho": "",
-  "novidades": "",
+  "tamanho": "A concluir",
+  "novidades": "2027 Summer",
   "fonte": "Spectral"
  },
  {
@@ -187,7 +189,7 @@
   "icone": "img/IDGicon.jpg",
   "prints": [],
   "video": "",
-  "tamanho": "",
+  "tamanho": "A concluir",
   "novidades": "2027 Summer",
   "fonte": "Quantico"
  },
