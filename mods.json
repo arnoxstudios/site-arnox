@@ -143,14 +143,15 @@
   "nome": "Guaraguai",
   "versoes": "v1, v1.5, v2 e v2.5",
   "ano": 2025,
-  "download": "",
+  "download": [ {"nome": "Fase 4", "link": "https://sharemods.com/gmw416ta7b7q/__40_TeO___41__Guaraguai_-_1ST_ANNIVERSARY_EDITION__OFFICIAL_VERSION_.zip.html" }
+]
   "imagem": "img/Ggcapa.jpg",
-  "descricao": "",
+  "descricao": "Em comemoração ao 1 ano de lançamento do Guaraguai, o mapa retorna com uma versão especialíssima atualizada para a FASE 4.",
   "icone": "img/GGicon.jpg",
   "prints": [],
   "video": "https://youtu.be/Tvponpt4OZM?is=rn_cU_XHb634_uS3",
-  "tamanho": "",
-  "novidades": "",
+  "tamanho": "220MB",
+  "novidades": "Mudanças visuais no relevo e cursos hídricos",
   "fonte": "Style Script"
  },
  {
@@ -172,12 +173,12 @@
   "versoes": "v0.9, v1 e v2",
   "ano": 2023,
   "download": "",
-  "imagem": "",
+  "imagem": "img/LSPcapa.jpg",
   "descricao": "",
   "icone": "",
   "prints": [],
   "video": "",
-  "tamanho": "",
+  "tamanho": "22MB",
   "novidades": "",
   "fonte": "Montserrat"
  },
