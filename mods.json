@@ -35,7 +35,12 @@
   "nome": "Transcarioca",
   "versoes": "v1, v2 e v2.5",
   "ano": 2026,
-  "download": "",
+  "downloads": [ 
+  { "nome": "Fase 3", "link": "https://sharemods.com/7tbyzr55c57e/_TeO___Mapa_TR__NSCARIOCA_-_PRA__A_S__CA_update___40_Official_Version_-_FASE_3__41_.zip.html" },
+  { "nome": "Fase 4", "link": "https://sharemods.com/p4lxidaylz1c/_TeO___Mapa_TR__NSCARIOCA_-_PRA__A_S__CA_update___40_Official_Version_-_FASE_4__41_.zip.html" },
+  { "nome": "Fase 4 WTIA", "link": "https://sharemods.com/xdsskf9nhh5c/_TeO___Mapa_TR__NSCARIOCA_-_PRA__A_S__CA_update___40_Official_Version_-_FASE_4_WTIA__41_.zip.html" },
+  { "nome": "Fase 4 LITE", "link": "https://sharemods.com/mlrcag537dkp/_TeO___Mapa_TR__NSCARIOCA_-_PRA__A_S__CA_update___40_Official_Version_-_FASE_4_LITE__41_.zip.html" }
+],
   "imagem": "img/Tccapa.png",
   "descricao": "Retorne ao Sudoeste do município do Rio de Janeiro! Explore um novo trecho da Cândido Benício, 2 novas linhas circulares e o bairro da Praça Seca. Viva a intensidade do novo Transcarioca!",
   "icone": "img/TCicon.jpg",
@@ -115,7 +120,9 @@
   "nome": "Central do Brasil",
   "versoes": "",
   "ano": 2025,
-  "download": "",
+  "downloads": [ { "nome": "Fase 3", "link": "https://sharemods.com/efokl43gd8e0/__40_TeO___41__Mapa_Central_do_Brasil_-_FASE_3__OFFICIAL_VERSION_.zip.html" },
+  { "nome": "Fase 4", "link": "https://sharemods.com/jdpjolglcu6p/__40_TeO___41__Mapa_Central_do_Brasil_-_FASE_4__OFFICIAL_VERSION_.zip.html" }
+ ],
   "imagem": "img/Cbcapa.png",
   "descricao": "O Centro do Rio te dá as boas-vindas! Descubra os encantos do coração e ponto de encontro de toda a Região Metropolitana do Rio de Janeiro, o icônico Terminal Américo Fontenelle. Essa versão é exclusiva para print's, mas vale a pena dar uma olhada!",
   "icone": "img/Cbicon.jpg",
