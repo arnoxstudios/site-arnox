@@ -56,3 +56,8 @@ nav img{height:22px}h1,h2,.art b{font-stretch:normal;font-weight:600}h2{font-siz
 .shots .ph{background:#1d1d1d;display:grid;place-items:center;color:#8c8c8c}
 .sq{display:flex;gap:16px;overflow-x:auto}.sq a{flex:0 0 31%;max-width:150px}.sq .art b{font-size:34px}.sq span{display:block;margin-top:8px}
 .cards{display:flex;gap:14px;overflow-x:auto}.cards div{flex:0 0 62%;max-width:260px;background:#222;border-radius:18px;padding:18px}
+
+img {
+  filter: none !important;
+  mix-blend-mode: normal !important;
+}
