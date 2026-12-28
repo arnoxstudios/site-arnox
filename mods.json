@@ -165,14 +165,14 @@
   "nome": "Little SP",
   "versoes": "v0.9, v1 e v2",
   "ano": 2023,
-  "download": "",
+  "downloads": [ {"nome": "Fase 3", "link": "https://www.mediafire.com/file/qgjgabsbeuup8qq/%255BT%2526O_Baixada_Skins%255D_Mapa_Little_SP_-_V2_%2528OFICIAL%2529.zip/file" } ],
   "imagem": "img/LSPcapa.jpg",
-  "descricao": "",
-  "icone": "img/placeholdericon.jpg",
+  "descricao": "A menor linha de ônibus do Brasil agora está no Proton Bus Simulator! Baixe agora o novo Little SP e ande pela 372F-10",
+  "icone": "img/LSPicon.png",
   "prints": [],
   "video": "",
   "tamanho": "22MB",
-  "novidades": "",
+  "novidades": "Mapa posto na fase 3",
   "fonte": "Montserrat"
  },
  {
