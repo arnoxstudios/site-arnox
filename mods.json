@@ -162,20 +162,6 @@
   "fonte": "Style Script"
  },
  {
-  "nome": "Estático CNR 3000",
-  "versoes": "",
-  "ano": 2024,
-  "download": "",
-  "imagem": "img/pchcapa.jpg",
-  "descricao": "",
-  "icone": "img/placeholdericon.jpg",
-  "prints": [],
-  "video": "",
-  "tamanho": "",
-  "novidades": "",
-  "fonte": "Montserrat"
- },
- {
   "nome": "Little SP",
   "versoes": "v0.9, v1 e v2",
   "ano": 2023,
@@ -202,47 +188,5 @@
   "tamanho": "A concluir",
   "novidades": "2027 Summer",
   "fonte": "Quantico"
- },
- {
-  "nome": "Estáticos Trens RJ e VLT Carioca",
-  "versoes": "",
-  "ano": 2026,
-  "download": "",
-  "imagem": "img/pchcapa.jpg",
-  "descricao": "",
-  "icone": "img/placeholdericon.jpg",
-  "prints": [],
-  "video": "",
-  "tamanho": "",
-  "novidades": "",
-  "fonte": "Montserrat"
- },
- {
-  "nome": "Project A",
-  "versoes": "",
-  "ano": "",
-  "download": "",
-  "imagem": "img/pchcapa.jpg",
-  "descricao": "",
-  "icone": "img/placeholdericon.jpg",
-  "prints": [],
-  "video": "",
-  "tamanho": "",
-  "novidades": "",
-  "fonte": "Montserrat"
- },
- {
-  "nome": "Project M",
-  "versoes": "",
-  "ano": "",
-  "download": "",
-  "imagem": "img/pchcapa.jpg",
-  "descricao": "",
-  "icone": "img/placeholdericon.jpg",
-  "prints": [],
-  "video": "",
-  "tamanho": "",
-  "novidades": "",
-  "fonte": "Montserrat"
  }
 ]
